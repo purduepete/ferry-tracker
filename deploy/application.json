@@ -64,7 +64,7 @@
     { "source": ".env.local", "target": "secrets\\source\\app.env", "kind": "secret", "required": true },
     { "source": ".env", "target": "secrets\\source\\fallback.env", "kind": "secret", "required": false }
   ],
-  "routes": [{ "hostname": "ferry-tracker.jimlertech.com", "catchPath": "/api/catch" }],
+  "routes": [{ "hostname": "ferry-tracker.headlonglabs.com", "catchPath": "/api/catch" }],
   "source": {
     "host": "jimbrownhome",
     "root": "C:\\Files\\Dev\\main\\ferry-tracker",

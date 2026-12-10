@@ -307,7 +307,7 @@ else { Write-Warn "deploy\watchdog.mjs is missing, so the watchdog task was skip
 # The tunnel is what makes the app public, so a rebuild that loses it should be loud.
 $tunnel = Get-Service -Name $TunnelServiceName -ErrorAction SilentlyContinue
 if (-not $tunnel) {
-    Write-Warn ("The '{0}' service is not installed, so ferry.jimlertech.com is NOT reachable. Install it with 'cloudflared service install <token>'." -f $TunnelServiceName)
+    Write-Warn ("The '{0}' service is not installed, so ferry.headlonglabs.com is NOT reachable. Install it with 'cloudflared service install <token>'." -f $TunnelServiceName)
 }
 else {
     if ($tunnel.StartType -ne 'Automatic') { Write-Warn ("The '{0}' service start type is {1}, not Automatic, so it will not survive a reboot." -f $TunnelServiceName, $tunnel.StartType) }

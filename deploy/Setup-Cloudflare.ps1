@@ -61,8 +61,8 @@ param(
     [string[]] $AllowEmail,
 
     [string] $AccountId = 'ec74856ed4fe9f15833c5419011f2507',
-    [string] $ZoneName = 'jimlertech.com',
-    [string] $Hostname = 'ferry.jimlertech.com',
+    [string] $ZoneName = 'headlonglabs.com',
+    [string] $Hostname = 'ferry.headlonglabs.com',
     [string] $TunnelName = 'ferry-tracker',
     [string] $ServiceUrl = 'http://127.0.0.1:8787',
     [string] $AppName = 'Ferry Tracker',

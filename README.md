@@ -24,7 +24,7 @@ respectively. The listener audit confirms source port 8787, and the redacted
 configuration confirms `C:\ProgramData\ferry-tracker` as its capture directory.
 It builds
 with Node 22 or newer and launches `server\dist\index.js` directly on
-`127.0.0.1:8787`. The `ferry-tracker.jimlertech.com` route keeps the
+`127.0.0.1:8787`. The `ferry-tracker.headlonglabs.com` route keeps the
 `/api/catch` Access bypass.
 
 All build commands use the staged release root (`workingDirectory: "."`).
@@ -289,7 +289,7 @@ npm run test:e2e
 Deploy the complete `frontend/dist`, `shared/dist` and `server/dist` together.
 The bootstrap works with
 `script-src 'self'` without an inline hash. The legacy Cloudflare rule for
-`ferry.jimlertech.com` pins the retired inline script and does not describe the
+`ferry.headlonglabs.com` pins the retired inline script and does not describe the
 current hostname's policy. No edge policy change is required for this bootstrap.
 
 The header's Appearance icon opens a popup with one square segmented theme control
